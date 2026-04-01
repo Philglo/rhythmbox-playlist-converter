@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Convertisseur de playlists
+Comment=Convertir et copier des playlists Rhythmbox
+Exec=python3 /home/apropos/convertir_musique.py
+Icon=rhythmbox
+Terminal=false
+Type=Application
+Categories=Audio;Video;

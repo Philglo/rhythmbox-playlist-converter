@@ -1,0 +1,9 @@
+[Plugin]
+Module=playlist_converter
+Loader=python3
+Name=Convertisseur de playlist
+Description=Convertir une playlist en MP3/FLAC/OGG et copier sur un appareil
+Authors=Philippe Glorieux
+Copyright=2026
+Website=
+Version=1.0
